@@ -1,8 +1,8 @@
 **Abstract:**  
-This wiki is intended to provide a documentation and changelog for elabFTW and the CeramScan program. While elabFTW provides an electronic laboratory notebook (ELN) with structured fields and a database for science, the CeramScan program by Fabian Zemke is interacting with this ELN. This solution enforces a common structure for sampleID's to allow for better machine readability and reproducibility. Hopefully, this will make your life easier.
+This wiki is intended to provide a documentation and changelog for elabFTW and the elabScan (originally "CeramScan") program. While elabFTW provides an electronic laboratory notebook (ELN) with structured fields and a database for science, the elabScan program by Fabian Zemke is interacting with this ELN. This solution enforces a common structure for SampleID's to allow for better machine readability and reproducibility. Hopefully, this will make your life easier.
 
-**Up to date CeramScan**  
-[CeramScan Download](CeramScan-Download)
+**Up to date elabScan**  
+[elabScan Download](elabScan-Download)
 
 
 # All sections
@@ -12,11 +12,11 @@ This wiki is intended to provide a documentation and changelog for elabFTW and t
 * [SampleID](SampleID)
 * [MeasurementID](MeasurementID)
 
-### CeramScan
-* [CeramScan Download](CeramScan-Download)
-* [CeramScan Documentation](CeramScan-Documentation)
-* [CeramScan Changelog](CeramScan-Changelog)
-* [CeramScan Support & Feature request](CeramScan-Support-&-Feature-request)
+### elabScan
+* [elabScan Download](elabScan-Download)
+* [elabScan Documentation](elabScan-Documentation)
+* [elabScan Changelog](elabScan-Changelog)
+* [elabScan Support & Feature request](elabScan-Support-&-Feature-request)
 
 ### ElabFTW
 * [ElabFTW Instructions](ElabFTW-Instructions)
@@ -26,6 +26,6 @@ This wiki is intended to provide a documentation and changelog for elabFTW and t
 * [Label Printer](Label-Printer)
 
 ### For Developers/Admins
-* [For Developers CeramScan](For-Developers-CeramScan)
+* [For Developers elabScan](For-Developers-elabScan)
 * [For Developers ElabFTW](For-Developers-ElabFTW)
 
