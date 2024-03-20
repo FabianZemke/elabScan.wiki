@@ -4,7 +4,7 @@
 ***
 
 **Data handling & ID's**
-* [Data handling](Data handling)
+* [Data handling](Data-handling)
 * [SampleID](SampleID)
 * [MeasurementID](MeasurementID)
 
