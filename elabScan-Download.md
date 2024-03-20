@@ -1,8 +1,6 @@
 **Table of contents:**
 
-__TOC__
 
-***
 ***
 
 # Download v1.618
