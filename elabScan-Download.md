@@ -1,4 +1,10 @@
+***
 
+**Table of contents:**
+
+- [Download v1.618](#download-v1618)
+- [Download previous version](#download-previous-version)
+  * [Download v1.6](#download-v16)
 
 ***
 
