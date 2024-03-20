@@ -20,6 +20,7 @@
 # Versions
 
 ## v1.6180 2024
+_No official release yet._
 * Added a chemical ID functionality
 
 ## v1.618 21.02.2023
