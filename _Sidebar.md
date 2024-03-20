@@ -16,11 +16,6 @@
 * [elabScan Changelog](elabScan-Changelog)
 * [elabScan Support & Feature request](elabScan-Support-&-Feature-request)
 
-***
-
-**ElabFTW**
-* [ElabFTW Instructions](ElabFTW-Instructions)
-* [ElabFTW Troubleshooting](ElabFTW-Troubleshooting)
 
 ***
 
