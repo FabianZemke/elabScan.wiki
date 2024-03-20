@@ -18,9 +18,6 @@ This wiki is intended to provide a documentation and changelog for elabFTW and t
 * [elabScan Changelog](elabScan-Changelog)
 * [elabScan Support & Feature request](elabScan-Support-&-Feature-request)
 
-### ElabFTW
-* [ElabFTW Instructions](ElabFTW-Instructions)
-* [ElabFTW Troubleshooting](ElabFTW-Troubleshooting)
 
 ### Printer
 * [Label Printer](Label-Printer)
