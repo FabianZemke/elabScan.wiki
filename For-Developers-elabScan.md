@@ -369,7 +369,7 @@ send(instructions=instructions, printer_identifier=printer, backend_identifier=b
 
 ## Classes
 
-<img src="https://github.com/FabianZemke/elabScan/assets/164162841/3c69a145-c058-4647-bbcf-5b4592b607f1" width="500">
+<img src="https://github.com/FabianZemke/elabScan/assets/164162841/3c69a145-c058-4647-bbcf-5b4592b607f1" width="1000">
 
 ### Ui_MainWindow
 > This is the class that was created from the .ui file.
