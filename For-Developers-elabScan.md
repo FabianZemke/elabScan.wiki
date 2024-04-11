@@ -32,7 +32,7 @@ Abstract:
 ## Miniconda environment
 
 * To create a new environment to work with:
-`conda create --name elabScan_v1_xxx`
+`conda create --name elabScan_v1_xxx python=3.9` 
 
 * To activate the new environment:
 `conda activate elabScan_v1_xxx`
