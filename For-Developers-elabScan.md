@@ -49,6 +49,23 @@ Abstract:
 
 * `pyside6-uic MainWindow.ui -o main_window.py`  
 
+## Convert the project to an executable
+
+* `pip install auto-py-to-exe`
+* `auto-py-to-exe`
+* Script location: Main python file
+* Onefile: "One directory"
+* Icon: Leave blank
+* Additional Files:
+	* Output folder with errorlog.txt
+	* config.txt
+	* Ui_MainWindow.py
+	* Gui_GetSet.py
+	* Resourcefile_rc.py
+* Settings:
+	* Output Directory: Whatever you want
+* Convert
+
 ## Python packages
 
 **Python version 3.9 is working, 3.10 and above has some issues with Pillow 9.5**
