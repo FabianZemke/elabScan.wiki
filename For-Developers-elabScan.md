@@ -105,6 +105,12 @@ Working version: brother_ql-0.9.4 future-0.18.3 packbits-0.6 pyusb-1.2.1
 Working version: airoSVG-2.7.1-py3-none-any.whl    
 `pip install cairosvg`  
 
+### Summary
+
+```
+pip install PySide6 Pillow==9.5.0 pandas qrcode opencv-python pyzbar openpyxl elabapi-python cairosvg
+pip install --upgrade brother_ql
+```
 
 ### Requirements.txt (needs to be updated)
 
