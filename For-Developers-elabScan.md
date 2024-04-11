@@ -102,8 +102,12 @@ Working version: brother_ql-0.9.4 future-0.18.3 packbits-0.6 pyusb-1.2.1
 `pip install --upgrade brother_ql`  
 
 * **Cairosvg: Convert SVG to PNG (elabScan version 1.618 or higher)**  
-Working version: airoSVG-2.7.1-py3-none-any.whl    
+Working version: cairoSVG-2.7.1-py3-none-any.whl    
 `pip install cairosvg`  
+
+* **requests: Needed for getting the info from PubchemID (elabScan version 1.6180 or higher)**  
+Working version: requests-2.31.0-py3-none-any.whl    
+`pip install requests`  
 
 ### Summary
 
